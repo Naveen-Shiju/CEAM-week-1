@@ -1,7 +1,7 @@
 # CEAM week 1
-Simple Image Editor - black and white 
+Simple Image Editor - Grayscale
 
-Takes in an image with brightness value 0 - 255
+Takes in a 5x5 image with brightness value 0 - 255 and perform operations on it without changing the original image. It uses python without any external libraries
 
 Can do the following functions -
 
